@@ -1,0 +1,3 @@
+This repository contains solutions to programming assignments for CS 225 at the University of Illinois Urbana Champaign. The course emphasizes implementation of data structures and algorithmic techniques in C++. Labs focus on fundamental structures including linked lists, trees, heaps, hash tables, and bloom filters, as well as applications like Huffman compression and image processing. Machine Problems (MPs) build on these concepts through larger projects such as recursive tree traversals, photo mosaics, layered image composition, and graph-based scheduling. Code is written in modern C++ using custom memory management, recursive algorithms, and object-oriented design patterns.
+
+Course Description: https://ece.illinois.edu/academics/courses/cs225
